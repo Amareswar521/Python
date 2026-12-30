@@ -5,7 +5,7 @@ while num>0:
     digit=num%10
     rev=rev*10+digit
     num//=10
-if temp==num:
+if temp==rev:
     print(temp,"is Palindrome")
 else:
     print(temp,"is not palindrome")
