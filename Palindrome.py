@@ -1,0 +1,11 @@
+num=int(input("Enter a value:"))
+temp=num
+rev=0
+while num>0:
+    digit=num%10
+    rev=rev*10+digit
+    num//=10
+if temp==num:
+    print(temp,"is Palindrome")
+else:
+    print(temp,"is not palindrome")
